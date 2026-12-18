@@ -17,6 +17,8 @@
 ---
 
 > *去看卡门线以外的风景*
+>
+> *Go see the view beyond the Kármán line.*
 
 <div align="center">
 
