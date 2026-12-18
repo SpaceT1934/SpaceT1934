@@ -16,29 +16,7 @@
 
 ---
 
-### 🎯
-
-| 🤖 | 🌊 | 🤝 | 🏭 |
-|:--:|:--:|:--:|:--:|
-| 虚拟世界 | 仿生机器人 | Agent | 机器人 |
-| Virtual World | Bionic Robot | AI Agent | Quadruped |
-
-> *让机器看懂世界 · 造像鱼一样游的机器人 · 去看卡门线以外的风景 · 在大地上走来走去*
->
-> *Teach machines to see · Build robots that swim like fish · Reach beyond the Kármán line · Walk across the earth*
-
----
-
-<div align="center">
-
-### 📫
-
-聊聊科技或者是艺术 — 都行。
-
-*Talk about tech or art — either way, I'm in.*
-
-
-</div>
+> *去看卡门线以外的风景*
 
 <div align="center">
 
